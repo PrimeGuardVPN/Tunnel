@@ -11,8 +11,8 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "FubbleTunnel",
-      url: "https://github.com/PrimeGuardVPN/Tunnel/releases/download/v26.12.10/FubbleTunnel.xcframework.zip",
-      checksum: "35a67e9f4904ecb20498359489143ade8e1e9ccbce37a7c4b6f8afd915c94183"
+      url: "https://github.com/PrimeGuardVPN/Tunnel/releases/download/v26.12.11/FubbleTunnel.xcframework.zip",
+      checksum: "3aba9c21644a50a1c16e806acd535fb4cc5166886f8642c463ac8d0b406f59ea"
     )
   ]
 )
